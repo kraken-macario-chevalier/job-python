@@ -1,0 +1,15 @@
+.git
+.github
+.gitignore
+.dockerignore
+.venv
+output
+out
+tests
+reports
+requirements-dev.txt
+pyproject.toml
+__pycache__
+**/__pycache__
+.pytest_cache
+.ruff_cache
